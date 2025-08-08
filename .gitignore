@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Vector Database
+chroma_db/
+
+# LLM Model File
+*.gguf

@@ -1,0 +1,29 @@
+# Hotel Information for The Local Palace
+
+## General Information
+- Hotel Name: The Local Palace
+- Location: 123 AI Avenue, Computerville
+- Check-in Time: 3:00 PM
+- Check-out Time: 11:00 AM
+- Contact Phone: 555-0101
+
+## Amenities
+- Swimming Pool: Yes, we have a large, heated indoor swimming pool. It is open from 6:00 AM to 10:00 PM.
+- Gym: Yes, a 24/7 fitness center is available for all guests.
+- Wi-Fi: Complimentary high-speed Wi-Fi is available in all rooms and common areas.
+- Parking: Free on-site parking is available for all guests.
+
+## Policies
+- Pet Policy: We are a pet-friendly hotel. A fee of $50 per pet, per stay applies.
+- Smoking Policy: All rooms are non-smoking. A cleaning fee will be charged for smoking in rooms.
+- Breakfast: Breakfast is not included in the standard room rate. A buffet breakfast is available for $25 per person at our restaurant, "The Data Plate".
+
+## Room Information
+- Standard Room: Features a queen-sized bed, a desk, and a private bathroom.
+- Deluxe Room: Larger than the standard room, with a king-sized bed and a city view.
+- Suite: Our largest room, featuring a separate living area, a king-sized bed, and a kitchenette.
+
+## Restaurant: The Data Plate
+- Cuisine: Modern India
+- Hours: 7:00 AM - 10:00 PM
+- Menu Highlights: The "Binary Burger", "Python Pasta", "SQL Salmon".
